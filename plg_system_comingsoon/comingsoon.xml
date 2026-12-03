@@ -9,7 +9,7 @@
     <version>2.0.0</version>
     <license>GNU General Public License version 3</license>
     <description>PLG_SYSTEM_COMINGSOON_MANIFEST_DESCRIPTION</description>
-    <namespace path="src">Joomla\\Plugin\\System\\Comingsoon</namespace>
+    <namespace path="src">Joomla\Plugin\System\Comingsoon</namespace>
     <files>
         <folder plugin="comingsoon">services</folder>
         <folder>src</folder>
@@ -24,7 +24,7 @@
         <folder>js</folder>
     </media>
     <config>
-        <fields name="params" addfieldprefix="Joomla\\Plugin\\System\\Comingsoon\\Field">
+        <fields name="params" addfieldprefix="Joomla\Plugin\System\Comingsoon\Field">
             <fieldset name="content" label="PLG_SYSTEM_COMINGSOON_FIELDSET_CONTENT">
                 <field name="title" type="text" default="" label="PLG_SYSTEM_COMINGSOON_CFG_TITLE" description="PLG_SYSTEM_COMINGSOON_CFG_TITLE_DESC" size="30"/>
                 <field name="caption" type="text" default="" label="PLG_SYSTEM_COMINGSOON_CFG_CAPTION" description="PLG_SYSTEM_COMINGSOON_CFG_CAPTION_DESC" size="30"/>
