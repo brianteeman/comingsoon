@@ -25,6 +25,13 @@ use Joomla\Event\SubscriberInterface;
 final class Comingsoon extends CMSPlugin implements SubscriberInterface
 {
     /**
+     * Load the plugin language files automatically.
+     *
+     * @var boolean
+     */
+    protected $autoloadLanguage = true;
+
+    /**
      * Subscribe to the application initialisation event.
      */
     public static function getSubscribedEvents(): array
