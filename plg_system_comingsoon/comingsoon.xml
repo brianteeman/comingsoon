@@ -113,10 +113,10 @@
 					size="30"
 				/>
 				<field
-					name="twitter"
+					name="x"
 					type="text"
-					label="PLG_SYSTEM_COMINGSOON_CFG_TWITTER"
-					description="PLG_SYSTEM_COMINGSOON_CFG_TWITTER_DESC"
+					label="PLG_SYSTEM_COMINGSOON_CFG_X"
+					description="PLG_SYSTEM_COMINGSOON_CFG_X_DESC"
 					default=""
 					size="30"
 				/>
