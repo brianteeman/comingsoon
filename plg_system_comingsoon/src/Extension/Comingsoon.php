@@ -11,13 +11,13 @@ declare(strict_types=1);
 
 namespace Joomla\Plugin\System\Comingsoon\Extension;
 
-\defined('_JEXEC') or die;
-
 use Joomla\CMS\Language\Text;
 use Joomla\CMS\Plugin\CMSPlugin;
 use Joomla\CMS\Plugin\PluginHelper;
 use Joomla\CMS\Uri\Uri;
 use Joomla\Event\SubscriberInterface;
+
+\defined('_JEXEC') or die;
 
 /**
  * Coming Soon system plugin.
