@@ -1,5 +1,4 @@
 <?php
-
 /**
  * @package     Joomla.Plugin
  * @subpackage  System.comingsoon
@@ -8,14 +7,16 @@
  * @license     GNU General Public License version 2 or later; see LICENSE.txt
  */
 
+declare(strict_types=1);
+
+namespace Joomla\\Plugin\\System\\Comingsoon\\Field;
+
 \defined('_JEXEC') or die;
 
-namespace Joomla\Plugin\System\Comingsoon\Field;
-
-use Joomla\CMS\Factory;
-use Joomla\CMS\Form\Field\TextareaField;
-use Joomla\CMS\HTML\HTMLHelper;
-use Joomla\CMS\Language\Text;
+use Joomla\\CMS\\Factory;
+use Joomla\\CMS\\Form\\Field\\TextareaField;
+use Joomla\\CMS\\HTML\\HTMLHelper;
+use Joomla\\CMS\\Language\\Text;
 
 /**
  * Whitelist textarea with a button to add the current remote address.

@@ -1,19 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension type="plugin" group="system" method="upgrade">
-    <name>PLG_SYSTEM_COMINGSOON</name>
+    <name>PLG_SYSTEM_COMINGSOON_MANIFEST_NAME</name>
     <author>Brian Teeman</author>
     <creationDate>December 2026</creationDate>
     <copyright>(C) 2026 Brian Teeman</copyright>
     <authorEmail>brian@teeman.net</authorEmail>
     <authorUrl>https://brian.teeman.net</authorUrl>
     <version>2.0.0</version>
-    <license>GNU General Public License version 2 or later</license>
-    <description>PLG_SYSTEM_COMINGSOON_XML_DESCRIPTION</description>
-    <namespace path="src">Joomla\Plugin\System\Comingsoon</namespace>
+    <license>GNU General Public License version 3</license>
+    <description>PLG_SYSTEM_COMINGSOON_MANIFEST_DESCRIPTION</description>
+    <namespace path="src">Joomla\\Plugin\\System\\Comingsoon</namespace>
     <files>
         <folder plugin="comingsoon">services</folder>
         <folder>src</folder>
-        <folder>forms</folder>
         <folder>tmpl</folder>
     </files>
     <languages>
@@ -25,7 +24,7 @@
         <folder>js</folder>
     </media>
     <config>
-        <fields name="params">
+        <fields name="params" addfieldprefix="Joomla\\Plugin\\System\\Comingsoon\\Field">
             <fieldset name="content" label="PLG_SYSTEM_COMINGSOON_FIELDSET_CONTENT">
                 <field name="title" type="text" default="" label="PLG_SYSTEM_COMINGSOON_CFG_TITLE" description="PLG_SYSTEM_COMINGSOON_CFG_TITLE_DESC" size="30"/>
                 <field name="caption" type="text" default="" label="PLG_SYSTEM_COMINGSOON_CFG_CAPTION" description="PLG_SYSTEM_COMINGSOON_CFG_CAPTION_DESC" size="30"/>

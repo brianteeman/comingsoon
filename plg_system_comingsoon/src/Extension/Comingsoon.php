@@ -1,5 +1,4 @@
 <?php
-
 /**
  * @package     Joomla.Plugin
  * @subpackage  System.comingsoon
@@ -8,27 +7,23 @@
  * @license     GNU General Public License version 2 or later; see LICENSE.txt
  */
 
+declare(strict_types=1);
+
+namespace Joomla\\Plugin\\System\\Comingsoon\\Extension;
+
 \defined('_JEXEC') or die;
 
-namespace Joomla\Plugin\System\Comingsoon\Extension;
-
-use Joomla\CMS\Application\CMSApplicationInterface;
-use Joomla\CMS\Language\Text;
-use Joomla\CMS\Plugin\CMSPlugin;
-use Joomla\CMS\Plugin\PluginHelper;
-use Joomla\CMS\Uri\Uri;
-use Joomla\Event\SubscriberInterface;
+use Joomla\\CMS\\Language\\Text;
+use Joomla\\CMS\\Plugin\\CMSPlugin;
+use Joomla\\CMS\\Plugin\\PluginHelper;
+use Joomla\\CMS\\Uri\\Uri;
+use Joomla\\Event\\SubscriberInterface;
 
 /**
  * Coming Soon system plugin.
  */
 final class Comingsoon extends CMSPlugin implements SubscriberInterface
 {
-    /**
-     * Application instance.
-     */
-    protected $app;
-
     /**
      * Subscribe to the application initialisation event.
      */
@@ -44,18 +39,24 @@ final class Comingsoon extends CMSPlugin implements SubscriberInterface
      */
     public function onAfterInitialise(): void
     {
-        if (!$this->getApplication()->isClient('site')) {
+        $app = $this->getApplication();
+
+        if (!$app->isClient('site')) {
             return;
         }
 
-        $app = $this->getApplication();
         $secret = trim((string) $this->params->get('secret', ''));
-        $whitelist = preg_split('/\s*\n\s*/', trim((string) $this->params->get('whitelist', '')), -1, PREG_SPLIT_NO_EMPTY);
+        $whitelist = preg_split(
+            '/\\s*\\n\\s*/',
+            trim((string) $this->params->get('whitelist', '')),
+            -1,
+            PREG_SPLIT_NO_EMPTY
+        );
 
         // A visitor who has already supplied the secret may continue to access the site.
-        $storedSecret = $app->getUserState('plg_system_comingsoon.secret', '');
+        $storedSecret = (string) $app->getUserState('plg_system_comingsoon.secret', '');
 
-        if ($secret !== '' && hash_equals($secret, (string) $storedSecret)) {
+        if ($secret !== '' && hash_equals($secret, $storedSecret)) {
             return;
         }
 
@@ -92,7 +93,10 @@ final class Comingsoon extends CMSPlugin implements SubscriberInterface
         $fonts = (string) $this->params->get('fonts', 'Roboto+Slab|Roboto');
         $font = explode('|', $fonts);
         $fontcss = array_map(static fn ($value) => str_replace('+', ' ', $value), $font);
-        $text = (string) $this->params->get('text', '<p>' . Text::_('PLG_SYSTEM_COMINGSOON_COMING_SOON') . '</p>');
+        $text = (string) $this->params->get(
+            'text',
+            '<p>' . Text::_('PLG_SYSTEM_COMINGSOON_COMING_SOON') . '</p>'
+        );
 
         $metaDesc = (string) $this->params->get('meta_desc', $app->get('MetaDesc'));
         $title = (string) $this->params->get('title', $app->get('sitename'));

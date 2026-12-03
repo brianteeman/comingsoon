@@ -1,18 +1,32 @@
 # Coming Soon
-## Joomla System Plugin
-![CLEAN (2)](https://user-images.githubusercontent.com/1296369/202232592-b52cca50-5797-461c-9095-d95bbae37400.png)
 
+A Joomla 6 system plugin that displays a custom Coming Soon page while a website is being developed.
 
-### Description
-While you are developing your web site this plugin will hide the site behind a Coming Soon Page. You can customise the text, select the background image and Google font pair giving you a combination of over 100 styles. An optional countdown clock and social media links can also be displayed. Additionally you can give a secret word, or whitelist one or more IP addresses, to allow access to the site while it is under development.
+You can customise the page title, subtitle and content, choose a background image and Google Font pair, display an optional countdown and social media links, and allow access using a secret query parameter or an IP address whitelist.
 
-### Download
-[Link](https://github.com/brianteeman/comingsoon/releases)
+## Requirements
 
-### Requirements
-- Joomla 4.x, 5.x or 6.x
-- Any template
-- No external libraries
+- Joomla 6
+- PHP version supported by Joomla 6
+- No external PHP or JavaScript libraries
 
-#### Joomla 3 - Haraka
-A version of this plugin [Haraka](https://github.com/brianteeman/haraka) was available for Joomla 3. This is no longer maintained but still works on a Joomla 3.x site.
+## Installation
+
+Download the latest `plg_system_comingsoon.zip` from the [GitHub Releases](https://github.com/brianteeman/comingsoon/releases) page and install it using Joomla's Extension Installer. Then enable **System - Coming Soon** in the System plugins.
+
+## Building a release
+
+Update the version in `plg_system_comingsoon/comingsoon.xml` and `update.xml), commit the changes, and push a version tag:
+
+```bash
+git tag v2.0.1
+git push origin v2.0.1
+```
+
+GitHub Actions builds the installable ZIP and attaches it to the matching GitHub release. The package contains the contents of `plg_system_comingsoon/` at its root, ready for installation.
+
+The workflow can also be run manually from the Actions tab by supplying a tag name.
+
+## Earlier Joomla versions
+
+The Joomla 3 version of this plugin, [Haraka](https://github.com/brianteeman/haraka), is no longer maintained.
