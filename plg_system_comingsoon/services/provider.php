@@ -14,6 +14,7 @@ use Joomla\CMS\Factory;
 use Joomla\CMS\Plugin\PluginHelper;
 use Joomla\DI\Container;
 use Joomla\DI\ServiceProviderInterface;
+use Joomla\Event\DispatcherInterface;
 use Joomla\Plugin\System\Comingsoon\Extension\Comingsoon;
 
 return new class () implements ServiceProviderInterface {
@@ -22,10 +23,11 @@ return new class () implements ServiceProviderInterface {
         $container->set(
             PluginInterface::class,
             $container->lazy(Comingsoon::class, static function (Container $container) {
-                return new Comingsoon(
-                    (array) PluginHelper::getPlugin('system', 'comingsoon'),
-                    Factory::getApplication()
-                );
+                $plugin = new Comingsoon((array) PluginHelper::getPlugin('system', 'comingsoon'));
+                $plugin->setDispatcher($container->get(DispatcherInterface::class));
+                $plugin->setApplication(Factory::getApplication());
+
+                return $plugin;
             })
         );
     }
