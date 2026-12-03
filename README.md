@@ -16,7 +16,7 @@ Download the latest `plg_system_comingsoon.zip` from the [GitHub Releases](https
 
 ## Building a release
 
-Update the version in `plg_system_comingsoon/comingsoon.xml` and `update.xml), commit the changes, and push a version tag:
+Update the version in `plg_system_comingsoon/comingsoon.xml` and `update.xml`, commit the changes, and push a version tag:
 
 ```bash
 git tag v2.0.1
