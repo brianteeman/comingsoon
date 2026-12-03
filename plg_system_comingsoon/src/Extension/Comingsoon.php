@@ -9,15 +9,15 @@
 
 declare(strict_types=1);
 
-namespace Joomla\\Plugin\\System\\Comingsoon\\Extension;
+namespace Joomla\Plugin\System\Comingsoon\Extension;
 
 \defined('_JEXEC') or die;
 
-use Joomla\\CMS\\Language\\Text;
-use Joomla\\CMS\\Plugin\\CMSPlugin;
-use Joomla\\CMS\\Plugin\\PluginHelper;
-use Joomla\\CMS\\Uri\\Uri;
-use Joomla\\Event\\SubscriberInterface;
+use Joomla\CMS\Language\Text;
+use Joomla\CMS\Plugin\CMSPlugin;
+use Joomla\CMS\Plugin\PluginHelper;
+use Joomla\CMS\Uri\Uri;
+use Joomla\Event\SubscriberInterface;
 
 /**
  * Coming Soon system plugin.
@@ -47,7 +47,7 @@ final class Comingsoon extends CMSPlugin implements SubscriberInterface
 
         $secret = trim((string) $this->params->get('secret', ''));
         $whitelist = preg_split(
-            '/\\s*\\n\\s*/',
+            '/\s*\n\s*/',
             trim((string) $this->params->get('whitelist', '')),
             -1,
             PREG_SPLIT_NO_EMPTY
