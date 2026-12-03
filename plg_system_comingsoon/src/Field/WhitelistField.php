@@ -9,14 +9,14 @@
 
 declare(strict_types=1);
 
-namespace Joomla\\Plugin\\System\\Comingsoon\\Field;
+namespace Joomla\Plugin\System\Comingsoon\Field;
 
 \defined('_JEXEC') or die;
 
-use Joomla\\CMS\\Factory;
-use Joomla\\CMS\\Form\\Field\\TextareaField;
-use Joomla\\CMS\\HTML\\HTMLHelper;
-use Joomla\\CMS\\Language\\Text;
+use Joomla\CMS\Factory;
+use Joomla\CMS\Form\Field\TextareaField;
+use Joomla\CMS\HTML\HTMLHelper;
+use Joomla\CMS\Language\Text;
 
 /**
  * Whitelist textarea with a button to add the current remote address.
