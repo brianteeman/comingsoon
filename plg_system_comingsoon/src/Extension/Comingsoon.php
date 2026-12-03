@@ -104,13 +104,14 @@ final class Comingsoon extends CMSPlugin implements SubscriberInterface
 
         $facebook = (string) $this->params->get('facebook', '');
         $instagram = (string) $this->params->get('instagram', '');
-        $twitter = (string) $this->params->get('twitter', '');
+        // Keep the previous setting as a fallback so existing installations retain their X link after updating.
+        $x = (string) $this->params->get('x', $this->params->get('twitter', ''));
         $youtube = (string) $this->params->get('youtube', '');
         $github = (string) $this->params->get('github', '');
 
         $facebook_url = 'https://facebook.com/' . rawurlencode($facebook);
         $instagram_url = 'https://instagram.com/' . rawurlencode($instagram);
-        $twitter_url = 'https://twitter.com/' . rawurlencode($twitter);
+        $x_url = 'https://x.com/' . rawurlencode(ltrim($x, '@'));
         $youtube_url = 'https://youtube.com/' . rawurlencode($youtube);
         $github_url = 'https://github.com/' . ltrim($github, '/');
 
