@@ -96,7 +96,7 @@
 					type="calendar"
 					label="PLG_SYSTEM_COMINGSOON_CFG_COUNTDOWN_DATE"
 					description="PLG_SYSTEM_COMINGSOON_CFG_COUNTDOWN_DATE_DESC"
-					default="2025-11-01 00:00:00"
+					default="2027-11-01 00:00:00"
 					format="%Y-%m-%d %H:%M:%S"
 					filterformat="Y-m-d H:i:s"
 					showtime="true"
