@@ -26,13 +26,47 @@
     <config>
         <fields name="params" addfieldprefix="Joomla\Plugin\System\Comingsoon\Field">
             <fieldset name="content" label="PLG_SYSTEM_COMINGSOON_FIELDSET_CONTENT">
-                <field name="title" type="text" label="PLG_SYSTEM_COMINGSOON_CFG_TITLE" description="PLG_SYSTEM_COMINGSOON_CFG_TITLE_DESC" default="" size="30" />
-                <field name="caption" type="text" label="PLG_SYSTEM_COMINGSOON_CFG_CAPTION" description="PLG_SYSTEM_COMINGSOON_CFG_CAPTION_DESC" default="" size="30" />
-                <field name="text" type="editor" label="PLG_SYSTEM_COMINGSOON_CFG_TEXT" description="PLG_SYSTEM_COMINGSOON_CFG_TEXT_DESC" default="" filter="safehtml" />
+                <field
+                    name="title"
+                    type="text"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_TITLE"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_TITLE_DESC"
+                    default=""
+                    size="30"
+                />
+                <field
+                    name="caption"
+                    type="text"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_CAPTION"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_CAPTION_DESC"
+                    default=""
+                    size="30"
+                />
+                <field
+                    name="text"
+                    type="editor"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_TEXT"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_TEXT_DESC"
+                    default=""
+                    filter="safehtml"
+                />
             </fieldset>
             <fieldset name="display" label="PLG_SYSTEM_COMINGSOON_FIELDSET_DISPLAY">
-                <field name="bgimage" type="imagelist" label="PLG_SYSTEM_COMINGSOON_CFG_IMAGE" description="PLG_SYSTEM_COMINGSOON_CFG_IMAGE_DESC" default="comingsoon.jpg" directory="media/plg_comingsoon/images" />
-                <field name="fonts" type="list" label="PLG_SYSTEM_COMINGSOON_CFG_FONTS" description="PLG_SYSTEM_COMINGSOON_CFG_FONTS_DESC" default="Alegreya+Sans|Roboto+Condensed">
+                <field
+                    name="bgimage"
+                    type="imagelist"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_IMAGE"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_IMAGE_DESC"
+                    default="comingsoon.jpg"
+                    directory="media/plg_comingsoon/images"
+                />
+                <field
+                    name="fonts"
+                    type="list"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_FONTS"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_FONTS_DESC"
+                    default="Alegreya+Sans|Roboto+Condensed"
+                >
                     <option value="Alegreya+Sans|Roboto+Condensed">Alegreya Sans, Roboto Condensed</option>
                     <option value="Amatic+SC|Josefin+Sans">Amatic SC, Josefin Sans</option>
                     <option value="Dancing+Script|EB+Garamond">Dancing Script, EB Garamond</option>
@@ -45,31 +79,113 @@
                 </field>
             </fieldset>
             <fieldset name="date" label="PLG_SYSTEM_COMINGSOON_FIELDSET_COUNTDOWN">
-                <field name="countdown" type="radio" label="PLG_SYSTEM_COMINGSOON_CFG_COUNTDOWN" description="PLG_SYSTEM_COMINGSOON_CFG_COUNTDOWN_DESC" default="1" layout="joomla.form.field.radio.switcher" filter="integer">
+                <field
+                    name="countdown"
+                    type="radio"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_COUNTDOWN"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_COUNTDOWN_DESC"
+                    default="1"
+                    layout="joomla.form.field.radio.switcher"
+                    filter="integer"
+                >
                     <option value="0">JNO</option>
                     <option value="1">JYES</option>
                 </field>
-                <field name="countdown_date" type="calendar" label="PLG_SYSTEM_COMINGSOON_CFG_COUNTDOWN_DATE" description="PLG_SYSTEM_COMINGSOON_CFG_COUNTDOWN_DATE_DESC" default="2027-11-01 00:00:00" format="%Y-%m-%d %H:%M:%S" filterformat="Y-m-d H:i:s" showtime="true" showon="countdown:1" />
+                <field
+                    name="countdown_date"
+                    type="calendar"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_COUNTDOWN_DATE"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_COUNTDOWN_DATE_DESC"
+                    default="2027-11-01 00:00:00"
+                    format="%Y-%m-%d %H:%M:%S"
+                    filterformat="Y-m-d H:i:s"
+                    showtime="true"
+                    showon="countdown:1"
+                />
             </fieldset>
             <fieldset name="social" label="PLG_SYSTEM_COMINGSOON_FIELDSET_SOCIALMEDIA">
-                <field name="facebook" type="text" label="PLG_SYSTEM_COMINGSOON_CFG_FACEBOOK" description="PLG_SYSTEM_COMINGSOON_CFG_FACEBOOK_DESC" default="" size="30" />
-                <field name="x" type="text" label="PLG_SYSTEM_COMINGSOON_CFG_X" description="PLG_SYSTEM_COMINGSOON_CFG_X_DESC" default="" size="30" />
-                <field name="instagram" type="text" label="PLG_SYSTEM_COMINGSOON_CFG_INSTAGRAM" description="PLG_SYSTEM_COMINGSOON_CFG_INSTAGRAM_DESC" default="" size="30" />
-                <field name="youtube" type="text" label="PLG_SYSTEM_COMINGSOON_CFG_YOUTUBE" description="PLG_SYSTEM_COMINGSOON_CFG_YOUTUBE_DESC" default="" size="30" />
-                <field name="github" type="text" label="PLG_SYSTEM_COMINGSOON_CFG_GITHUB" description="PLG_SYSTEM_COMINGSOON_CFG_GITHUB_DESC" default="" size="30" />
+                <field
+                    name="facebook"
+                    type="text"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_FACEBOOK"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_FACEBOOK_DESC"
+                    default=""
+                    size="30"
+                />
+                <field
+                    name="x"
+                    type="text"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_X"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_X_DESC"
+                    default=""
+                    size="30"
+                />
+                <field
+                    name="instagram"
+                    type="text"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_INSTAGRAM"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_INSTAGRAM_DESC"
+                    default=""
+                    size="30"
+                />
+                <field
+                    name="youtube"
+                    type="text"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_YOUTUBE"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_YOUTUBE_DESC"
+                    default=""
+                    size="30"
+                />
+                <field
+                    name="github"
+                    type="text"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_GITHUB"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_GITHUB_DESC"
+                    default=""
+                    size="30"
+                />
             </fieldset>
             <fieldset name="access" label="PLG_SYSTEM_COMINGSOON_FIELDSET_CLIENTACCESS">
-                <field name="secret" type="text" label="PLG_SYSTEM_COMINGSOON_CFG_SECRET" description="PLG_SYSTEM_COMINGSOON_CFG_SECRET_DESC" default="" size="30" />
-                <field name="whitelist" type="whitelist" label="PLG_SYSTEM_COMINGSOON_CFG_WHITELIST" description="PLG_SYSTEM_COMINGSOON_CFG_WHITELIST_DESC" default="" rows="10" cols="35" />
+                <field
+                    name="secret"
+                    type="text"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_SECRET"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_SECRET_DESC"
+                    default=""
+                    size="30"
+                />
+                <field
+                    name="whitelist"
+                    type="whitelist"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_WHITELIST"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_WHITELIST_DESC"
+                    default=""
+                    rows="10"
+                    cols="35"
+                />
             </fieldset>
             <fieldset name="meta" label="PLG_SYSTEM_COMINGSOON_FIELDSET_METADATA">
-                <field name="robots" type="list" label="JFIELD_METADATA_ROBOTS_LABEL" description="JFIELD_METADATA_ROBOTS_DESC" default="noindex, nofollow">
+                <field
+                    name="robots"
+                    type="list"
+                    label="JFIELD_METADATA_ROBOTS_LABEL"
+                    description="JFIELD_METADATA_ROBOTS_DESC"
+                    default="noindex, nofollow"
+                >
                     <option value="index, follow"></option>
                     <option value="noindex, follow"></option>
                     <option value="index, nofollow"></option>
                     <option value="noindex, nofollow"></option>
                 </field>
-                <field name="meta_desc" type="textarea" label="PLG_SYSTEM_COMINGSOON_CFG_META_DESC" description="PLG_SYSTEM_COMINGSOON_CFG_META_DESC_DESC" rows="10" cols="35" default="" />
+                <field
+                    name="meta_desc"
+                    type="textarea"
+                    label="PLG_SYSTEM_COMINGSOON_CFG_META_DESC"
+                    description="PLG_SYSTEM_COMINGSOON_CFG_META_DESC_DESC"
+                    rows="10"
+                    cols="35"
+                    default=""
+                />
             </fieldset>
         </fields>
     </config>
