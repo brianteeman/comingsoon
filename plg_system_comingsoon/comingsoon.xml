@@ -66,7 +66,7 @@
                     label="PLG_SYSTEM_COMINGSOON_CFG_FONTS"
                     description="PLG_SYSTEM_COMINGSOON_CFG_FONTS_DESC"
                     default="Alegreya+Sans|Roboto+Condensed"
-                >
+                    >
                     <option value="Alegreya+Sans|Roboto+Condensed">Alegreya Sans, Roboto Condensed</option>
                     <option value="Amatic+SC|Josefin+Sans">Amatic SC, Josefin Sans</option>
                     <option value="Dancing+Script|EB+Garamond">Dancing Script, EB Garamond</option>
@@ -87,7 +87,7 @@
                     default="1"
                     layout="joomla.form.field.radio.switcher"
                     filter="integer"
-                >
+                    >
                     <option value="0">JNO</option>
                     <option value="1">JYES</option>
                 </field>
@@ -171,7 +171,7 @@
                     label="JFIELD_METADATA_ROBOTS_LABEL"
                     description="JFIELD_METADATA_ROBOTS_DESC"
                     default="noindex, nofollow"
-                >
+                    >
                     <option value="index, follow"></option>
                     <option value="noindex, follow"></option>
                     <option value="index, nofollow"></option>
